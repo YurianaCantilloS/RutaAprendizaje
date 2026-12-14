@@ -4,9 +4,9 @@ Planificador de aprendizaje de ocho semanas con módulos editables, temario, rec
 
 ## Vista previa
 
-![Mi Ruta Profesional — Mi mapa de 8 semanas con datos de ejemplo](vista-previa.svg)
+![Panel con mapa de ocho semanas y progreso de un perfil ficticio](vista-real.png)
 
-Vista ilustrada del software basada en su interfaz, con datos de ejemplo.
+Captura de la interfaz en ejecución con datos de demostración.
 
 ## Funcionalidades
 
